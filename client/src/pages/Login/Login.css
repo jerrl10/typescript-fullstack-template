@@ -1,0 +1,50 @@
+#login {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 10vh;
+  gap: 30px;
+  height: 100%;
+}
+#login .bankid-icon {
+  opacity: .1;
+  width: auto;
+}
+#login .bankid-wrapper {
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(0 0 0 / 6%);
+  border-radius: 6px;
+  width:  calc(160px + 20px * 2);
+  height: calc(160px + 20px * 2);
+  padding: 20px;
+}
+#login .bankid-wrapper > * {
+  grid-area: 1 / 1;
+}
+#login .bankid-wrapper-inner {
+  background: #fff;
+  transition: opacity .3s;
+  opacity: 0;
+  width: 160px;
+  height: 160px;
+  position: relative;
+}
+#login.loading .bankid-wrapper-inner {
+  opacity: 1;
+}
+#login .login-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+#login .form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 32px;
+  gap: 16px;
+  width: 260px;
+}

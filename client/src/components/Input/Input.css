@@ -1,0 +1,22 @@
+.input {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 2px;
+}
+.input input {
+  font: inherit;
+  border: 1px solid rgb(0 0 0 / 20%);
+  border-radius: 4px;
+  padding: 8px 10px;
+  outline: none;
+}
+.input input:focus {
+  border-color: rgb(0 0 0 / 40%);
+}
+.input.input-error input {
+  border-color: #f00 !important;
+}
+.input.input-error label {
+  color: #f00;
+}

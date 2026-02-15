@@ -1,0 +1,9 @@
+#layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+#layout .layout-inner {
+  flex-grow: 1;
+  padding: 30px 40px;
+}

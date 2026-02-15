@@ -1,0 +1,32 @@
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+}
+#header > * {
+  flex: 1;
+}
+#header .md {
+  display: flex;
+  justify-content: center;
+}
+#header .rt {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+#header .links {
+  display: flex;
+  gap: 30px;
+}
+#header .user {
+  display: flex;
+  gap: 20px;
+}
+#header .user-links,
+#header .admin-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}

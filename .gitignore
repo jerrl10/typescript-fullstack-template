@@ -1,0 +1,9 @@
+node_modules/
+backend/public/*
+dist/
+!.gitkeep
+.claude/
+.vscode/
+.env
+.DS_Store
+CODE_GUIDELINES.md

@@ -1,0 +1,10 @@
+#auctions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#auctions .empty {
+  text-align: center;
+  padding: 20px;
+}

@@ -1,0 +1,28 @@
+#search {
+  background: rgb(0 0 0 / 8%);
+  border-radius: 99px;
+  display: inline-flex;
+  position: relative;
+}
+#search input {
+  all: unset;
+  line-height: 1;
+  height: 46px;
+  padding: 0 18px;
+  padding-left: 42px;
+  width: 100%;
+}
+#search input::placeholder {
+  color: rgb(0 0 0 / 100%);
+  transition: color .3s;
+}
+#search input:focus::placeholder {
+  color: rgb(0 0 0 / 30%);
+}
+#search .icon {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  padding: 0 12px;
+}

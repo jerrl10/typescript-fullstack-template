@@ -1,0 +1,15 @@
+#start {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 10vh;
+  height: 100%;
+}
+#start h2 {
+  margin-bottom: 16px;
+}
+#start .button {
+  background: #ddd;
+  color: #000;
+}

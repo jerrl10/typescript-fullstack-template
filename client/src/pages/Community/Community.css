@@ -1,0 +1,8 @@
+#community {
+  display: flex;
+  justify-content: center;
+}
+#community .empty {
+  text-align: center;
+  padding: 20px;
+}

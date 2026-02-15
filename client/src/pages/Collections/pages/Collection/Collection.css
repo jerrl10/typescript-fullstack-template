@@ -1,0 +1,37 @@
+#collection .collection-header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+#collection .collection-header h4 {
+  font-weight: 400;
+  opacity: .6;
+}
+#collection .item {
+  margin-bottom: 40px;
+}
+#collection .item-image {}
+#collection .item-image img {
+  max-width: 100%;
+}
+#collection .item-footer {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+  gap: 2px;
+}
+#collection .item-count {
+  font-weight: 300;
+  font-size: 14px;
+  margin-bottom: 2px;
+  opacity: .8;
+}
+#collection .item-name {
+  font-weight: 500;
+  font-size: 20px;
+}
+#collection .item-rarity {
+  display: flex;
+  justify-content: space-between;
+}

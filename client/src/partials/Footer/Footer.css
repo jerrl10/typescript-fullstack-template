@@ -1,0 +1,11 @@
+#footer {
+  color: #666;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  padding: 30px 40px;
+}
+#footer .placeholder::before {
+  content: "...";
+  visibility: hidden;
+}

@@ -1,0 +1,22 @@
+services:
+  mariadb:
+    image: mariadb:12.1.2
+    command: ["--sql_mode=ANSI_QUOTES"]
+    ports:
+      - 3308:3306
+    restart: unless-stopped
+    environment:
+      TZ: Europe/Stockholm
+      MYSQL_ROOT_PASSWORD: x2M8dFSLT8zpf9nHQwVRsOcs9xI1bWaZ
+      MYSQL_DATABASE: cgpremium
+    volumes:
+      - mariadb:/var/lib/mysql
+  adminer:
+    image: adminer
+    ports:
+      - 8080:8080
+    restart: unless-stopped
+    environment:
+      ADMINER_DEFAULT_SERVER: mariadb
+volumes:
+  mariadb:

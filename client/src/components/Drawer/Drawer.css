@@ -1,0 +1,33 @@
+.drawer-overlay {
+  background: rgb(0 0 0 / 10%);
+  opacity: 0;
+  transition: opacity .2s, visibility .2s;
+  visibility: hidden;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+.drawer.open .drawer-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+.drawer-inner {
+  background: #fff;
+  opacity: 0;
+  transition: opacity .2s, transform .2s, visibility .2s;
+  transform: translateX(30%);
+  visibility: hidden;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 2;
+}
+.drawer.open .drawer-inner {
+  opacity: 1;
+  transform: translateX(0);
+  visibility: visible;
+}

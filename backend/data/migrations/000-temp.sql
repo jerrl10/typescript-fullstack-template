@@ -1,0 +1,13 @@
+DROP TABLE IF EXISTS "auctions";
+DROP TABLE IF EXISTS "collectionCardVariants";
+DROP TABLE IF EXISTS "collections";
+DROP TABLE IF EXISTS "logins";
+DROP TABLE IF EXISTS "migrations";
+DROP TABLE IF EXISTS "orderItems";
+DROP TABLE IF EXISTS "orders";
+DROP TABLE IF EXISTS "productCategories";
+DROP TABLE IF EXISTS "products";
+DROP TABLE IF EXISTS "sessions";
+DROP TABLE IF EXISTS "swishPayments";
+DROP TABLE IF EXISTS "walletTransactions";
+RENAME TABLE "users" TO "user";

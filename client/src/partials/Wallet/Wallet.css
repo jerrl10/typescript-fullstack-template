@@ -1,0 +1,12 @@
+#wallet {}
+#wallet .wallet-button {
+  all: unset;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(0 0 0 / 8%);
+  border-radius: 99px;
+  height: 46px;
+  padding: 0 18px;
+  gap: 8px;
+}
